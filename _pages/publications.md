@@ -7,11 +7,13 @@ author_profile: true
 
 {% include base_path %}
 
+**Summary:** 6 refereed journal articles (5 as first author), 10 refereed conference papers (8 as first author), and 3 journal manuscripts under review.
+
 A full and up-to-date list is available on my <a href="https://scholar.google.com/citations?user=lNJOjrQAAAAJ">Google Scholar profile</a>.
 
 ## Journal Articles
 
-1. **G. Wang** and Y. Chen, "A Unified Control Framework for Circular Flocking via Novel Polar Elliptical Lattices," *IEEE Transactions on Automatic Control*, 2026 (early access). [[DOI]](https://doi.org/10.1109/TAC.2026.3755661)
+1. **G. Wang** and Y. Chen, "A Unified Control Framework for Circular Flocking via Novel Polar Elliptical Lattices," *IEEE Transactions on Automatic Control*, 2026. [[DOI]](https://doi.org/10.1109/TAC.2026.3755661)
 
 2. **G. Wang** and Y. Chen, "A Systematic Control Parameter Tuning Framework Based on a Dual-Loop Model Predictive Control Architecture," *ASME Journal of Dynamic Systems, Measurement, and Control*, vol. 148, no. 3, 031008, 2026. [[DOI]](https://doi.org/10.1115/1.4070412)
 
@@ -52,9 +54,3 @@ A full and up-to-date list is available on my <a href="https://scholar.google.co
 2. **G. Wang** and Y. Chen, "Frenet Frame-based Cooperative Trajectory Planning and Optimization for Vehicle Flocking on Curvilinear Roads," *IEEE Transactions on Intelligent Transportation Systems*, under review.
 
 3. Y. Yang, **G. Wang**, Y. Chen, and J. Yang, "Uncertainty-Aware Hierarchical Lane-Changing Decision-Making for Autonomous Driving," *IEEE Transactions on Intelligent Vehicles*, under review.
-
-## In Preparation
-
-1. **G. Wang** and Y. Chen, "Powertrain-Informed Eco-Flocking for Connected Electric Vehicles via Spatial MPC," in preparation.
-
-2. **G. Wang** and Y. Chen, "A Hybrid LLM-Control Framework for Personalized Multi-Vehicle Cooperation," in preparation.

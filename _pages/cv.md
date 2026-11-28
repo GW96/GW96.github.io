@@ -12,25 +12,19 @@ redirect_from:
 Education
 ======
 * **Ph.D. in Systems Engineering**, Arizona State University, 2022–2026
-  * Advisor: Prof. Yan Chen
+  * Advisor: Dr. Yan Chen
   * Dissertation: *New Flocking Rules, Control, and Optimization of Multi-Agent Mobile Systems with Applications to Connected and Automated Vehicles*
 * **M.S. in Communication and Transportation Engineering**, Tongji University, China, 2018–2021
 * **B.S. in Vehicle Engineering**, Dalian Jiaotong University, China, 2014–2018
 
-Research and Industry Experience
+Work Experience
 ======
-* **Staff Robotics Engineer**, Symbotic, Wilmington, MA, 2026–present
-  * Multi-agent path planning for autonomous warehouse robot fleets
-* **Graduate Research Assistant**, Arizona State University, Mesa, AZ, 2022–2026
-  * Advisor: Prof. Yan Chen
-* **Summer Intern**, The Corradino Group, Indianapolis, IN, 2025
-  * Advisor: Dr. Yang (Johnny) Han
-* **Graduate Research Assistant**, Tongji University, Shanghai, China, 2018–2021
-  * Advisor: Prof. Lihui Ren
+* **Staff Robotics Engineer**, Symbotic, Wilmington, MA, 06/2026–present
+* **Summer Intern**, The Corradino Group, Indianapolis, IN, 05/2025–08/2025
 
 Sponsored Research
 ======
-* U-Haul International, Inc., "Energy Efficiency Analysis of U-Haul Truck–Trailer Systems," 2025 — led energy modeling, data analysis, and student mentorship
+* U-Haul International, Inc., "Energy Efficiency Analysis of U-Haul Truck–Trailer Systems," 2025–2026 — led energy modeling, data analysis, and student mentorship
 * Office of Naval Research, "Development and Demonstration of Enhanced Transient Flocking Behaviors for a Large Group of Mobile Agents," 2022–2024 — developed flocking algorithms and conducted experimental validation
 
 Proposal Development
@@ -41,7 +35,7 @@ Proposal Development
 
 Publications
 ======
-See the full, categorized list on the [Publications](/publications/) page.
+6 refereed journal articles, 10 refereed conference papers, and 3 journal manuscripts under review. See the full, categorized list on the [Publications](/publications/) page.
 
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
@@ -65,10 +59,10 @@ See the [Teaching](/teaching/) page for details.
 
 Service
 ======
-* Special Session Organizer, ACC 2026 (proposal submitted)
+* Special Session Organizer, four sessions at ACC 2026 and MECC 2026
 * Session Chair, 12th IFAC Symposium on Intelligent Autonomous Vehicles, 2025
 * Student Liaison, ASME Automotive and Transportation Systems Technical Committee, since 2025
-* Vice Chair, ASME Arizona Section, since 2024
+* Vice Chair, ASME Arizona Section, 2024–2026
 * Reviewer for 10 journals and 9 conferences — see the [Service](/service/) page
 
 Skills
