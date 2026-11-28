@@ -11,6 +11,7 @@ redirect_from:
 * 2025 DSCD Rising Star, Modeling, Estimation and Control Conference (MECC 2025), American Society of Mechanical Engineers (ASME)
 * 2025 Student Stellar Award, American Society of Mechanical Engineers (ASME)
 * 2023 Milestone Award, School of Manufacturing Systems and Networks, Arizona State University
+* 2022–2025 Student Travel Grants (five times): MECC 2022, ACC 2023, MECC 2023, MECC 2024, MECC 2025
 * 2022.01 Excellent Thesis for Master of Tongji University
 * 2020.12 National Scholarship, Ministry of Education (China)
 * 2019.11 National Second Prize of China Post-Graduate Mathematical Contest In Modeling, Ministry of Education Degree and Graduate Education Development Centre (China)

@@ -47,6 +47,14 @@ A full and up-to-date list is available on my <a href="https://scholar.google.co
 
 ## Under Review
 
-- Powertrain-aware eco-driving control for BEV/HEV platforms using spatial MPC with learned energy-consumption models, submitted to *IEEE Transactions on Vehicular Technology*.
-- Cooperative trajectory planning as Frenet-frame optimal control for multi-vehicle highway scenarios, submitted to *IEEE Transactions on Intelligent Transportation Systems*.
-- LLM-assisted, context-aware cooperative driving integrated with traditional planners, submitted to *IEEE Transactions on Intelligent Transportation Systems*.
+1. **G. Wang** and Y. Chen, "Vehicle Flocking for Cooperative Motion of Connected and Automated Vehicles on Multi-Lane Roads: Flocking Rules and Control Method," *IEEE Transactions on Automatic Control*, under review.
+
+2. **G. Wang** and Y. Chen, "Frenet Frame-based Cooperative Trajectory Planning and Optimization for Vehicle Flocking on Curvilinear Roads," *IEEE Transactions on Intelligent Transportation Systems*, under review.
+
+3. Y. Yang, **G. Wang**, Y. Chen, and J. Yang, "Uncertainty-Aware Hierarchical Lane-Changing Decision-Making for Autonomous Driving," *IEEE Transactions on Intelligent Vehicles*, under review.
+
+## In Preparation
+
+1. **G. Wang** and Y. Chen, "Powertrain-Informed Eco-Flocking for Connected Electric Vehicles via Spatial MPC," in preparation.
+
+2. **G. Wang** and Y. Chen, "A Hybrid LLM-Control Framework for Personalized Multi-Vehicle Cooperation," in preparation.

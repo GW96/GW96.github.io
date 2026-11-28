@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a **Staff Robotics Engineer at [Symbotic](https://www.symbotic.com/)** in Boston, MA, where I develop multi-agent path planning and coordination for large-scale autonomous warehouse robot fleets. I received my **Ph.D. in Systems Engineering from Arizona State University** in 2026, where I worked in the Dynamic Systems and Control Laboratory under the supervision of Dr. Yan Chen.
+I am a **Staff Robotics Engineer at [Symbotic](https://www.symbotic.com/)** in Wilmington, MA, where I develop multi-agent path planning and coordination for large-scale autonomous warehouse robot fleets. I received my **Ph.D. in Systems Engineering from Arizona State University** in 2026, where I worked in the Dynamic Systems and Control Laboratory under the supervision of Dr. Yan Chen.
 
 My research lies at the intersection of **control theory, optimization, and learning** for multi-agent autonomous systems. I am particularly interested in how networked vehicles and robots can coordinate safely and efficiently under real-world constraints, and in making optimization-based controllers easier to tune and deploy. I have authored more than 15 peer-reviewed publications in venues including *IEEE Transactions on Automatic Control*, *IEEE Control Systems Letters*, *ASME Journal of Dynamic Systems, Measurement, and Control*, and the *American Control Conference*.
 
