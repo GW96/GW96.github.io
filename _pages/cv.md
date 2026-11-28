@@ -17,7 +17,7 @@ Education
 
 Work experience
 ======
-* 2026–present: Senior Robotics Engineer, Symbotic, Boston, MA
+* 2026–present: Staff Robotics Engineer, Symbotic, Boston, MA
   * Multi-agent path planning and coordination for large-scale autonomous warehouse robot fleets
 * 2025 (summer): Intern, The Corradino Group, Indianapolis, IN
   * Multi-modal AI agent frameworks for transportation data analysis
